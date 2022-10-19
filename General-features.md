@@ -28,6 +28,9 @@ For example, ADC 1 can be sent to the ADC LUT mixer 1, 2, 3 or/and 4 simultaneou
 
 As with the DAC LUT, each ADC LUT can store up to 128000 points per channel that can be read at 2GS/s.
 
+![mem_ch_git_2](https://user-images.githubusercontent.com/116007376/196698582-b3e661d7-5ce2-477a-b20d-4f13049d77bc.svg)
+
+
 
 
 ### Sequencer
