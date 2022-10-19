@@ -3,7 +3,7 @@ This section explains how to use the driver to generate a given sequence of puls
 ### Pulses generation
 
 `
-pulse_sin = dict(label='signal',                            #label of the pulses, if the several pulses have the same labels they will use the same pointer 
+pulse_sin = dict(label='signal',                            # label of the pulse 
                           module='DAC',                     # 'DAC' or 'ADC'
                           channel=channel_ro,               # DAC channel
                           mode='sin',                       # if DAC 'sin', 'trigger', 'sin+sin' can be used
