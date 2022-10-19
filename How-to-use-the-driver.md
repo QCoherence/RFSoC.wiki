@@ -15,7 +15,8 @@ rfsoc.acquisition_mode('INT')
 rfsoc.n_points(n_points)
 
 ```
-`acquition_mode()` can be set to 'RAW' or 'INT' 
+- `acquition_mode()` can be set to 'RAW' or 'INT'. In the first case the raw output of the mixer will be given. In the second case the output is integrated and only the I and Q componant of the recorded signal is given. 
+- `n_points()` set the number of time the loop out is repeated ([see](https://github.com/QCoherence/RFSoC/wiki/General-features#sequencer)).
 
 
 
