@@ -69,8 +69,26 @@ The parameters for the acquisition are:
 
 ### Function parameters 
 
-To define the pulses and acquisition we have to define the parameters of that pulses, labelled ```python
- param```
+To define the pulses and acquisition we have to define the parameters of that pulses, labelled ```param```. For each of them but the 'trigger' (which take None as an argument) they are dictonary. Hereafter are some examples displaying the parameters of the different mode: 
+
+```python 
+
+param_sin = {'amp':amp,
+             'freq':freq,
+             'phase_offset':phase_offset,
+             'dc_offset':dc_offset,}
+
+param_DC = {'amp':amp}
+
+param_sin_sin = {'amp1':amp,
+                 'amp2':amp,
+                 'freq1':freq1,
+                 'freq2':freq2,
+                 'phase_offset1':phase_offset1,
+                 'phase_offset2':phase_offset2,
+                 'dc_offset':dc_offset}
+
+```
 
 
 ### Acquisition parameters
