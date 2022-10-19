@@ -26,9 +26,15 @@ For example, ADC 1 can be sent to the ADC LUT mixer 1, 2, 3 or/and 4 simultaneou
 
 ### Analogue to Digital Lookup table
 
-As with the DAC LUT, each ADC LUT can store up to 128000 points per channel that can be read at 2GS/s.
+As with the DAC LUT, each ADC LUT can store up to 128000 points per channel that can be read at 2GS/s. However,the structure is quite different. First, you have to define the number of points to acquire per channel in the sequencer. Moreover, as shown in the following figure: 
 
 ![mem_ch_git_2](https://user-images.githubusercontent.com/116007376/196699075-9e9dc71b-713f-47dc-b8ca-1d2598279c61.svg)
+
+we can define three pointers for the ADC: 
+- a start pointer, it has the same role as for the DAC. 
+- a loop pointer, it will be the new start address after the first stop.
+- a stop pointer, 
+
 
 
 ### Sequencer
