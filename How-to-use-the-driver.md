@@ -2,24 +2,21 @@ This section explains how to use the driver to generate a given sequence of puls
 
 ## Import the driver and set acquisition parameters
 
-After importing the RFSoC driver you can create a station in QCodes using the following commandes: 
-
-
 The RFSoC driver can be imported using: 
 ```python 
 from RFSoC import RFSoC
 rfsoc = RFSoC('RFSoC', 'TCPIP::{}::{}::SOCKET'.format('YOUR_IP',5001))
 ```
 
-where `'YOUR_IP'` is actually your IP.  
-
-
+where `'YOUR_IP'` is actually your IP. Then some acquisition parameters can be set using the following commands: 
 
 ```python
 rfsoc.acquisition_mode('INT')
 rfsoc.n_points(n_points)
 
 ```
+`acquition_mode()` can be set to 'RAW' or 'INT' 
+
 
 
 ## Pulses and acquisition generation
