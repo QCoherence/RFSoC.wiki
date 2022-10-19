@@ -14,9 +14,7 @@ In addition to that, pointers can be set to define from where in the memory the 
 
 ![mem_git_2](https://user-images.githubusercontent.com/116007376/196686300-3f355557-39af-4d87-af17-91d30d8206ee.svg)
 
-
-
-
+Each waveforms is attached to a pointer used to keep track of the starting address. Also, each waveforms is separated by a stop bit (crossed out box). 
 
 ### Analogue to Digital (ADC) mixing scheme
 ### Analogue to Digital Lookup table
