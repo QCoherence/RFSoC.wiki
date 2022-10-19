@@ -33,7 +33,7 @@ As with the DAC LUT, each ADC LUT can store up to 128000 points per channel that
 we can define three pointers for the ADC: 
 - a start pointer, it has the same role as for the DAC. 
 - a loop pointer, it will be the new start address after the first stop.
-- a stop pointer, 
+- a stop pointer, it is where the LUT stop playing and restart from the loop pointer if needed. 
 
 
 
