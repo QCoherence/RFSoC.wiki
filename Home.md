@@ -3,10 +3,15 @@
 ***
 
 1. [General features](https://github.com/QCoherence/RFSoC/wiki/General-features)
- * Digital to Analogue (DAC) Lookup table (LUT)
- * Analogue to Digital (ADC) mixing scheme
- * Analogue to Digital Lookup table
- * Sequencer
+
+ * [Digital to Analogue (DAC) Lookup table (LUT)](https://github.com/QCoherence/RFSoC/wiki/General-features#digital-to-analogue-dac-lookup-table-lut)
+
+ * [Analogue to Digital (ADC) mixing scheme](https://github.com/QCoherence/RFSoC/wiki/General-features#analogue-to-digital-adc-mixing-scheme)
+
+ * [Analogue to Digital Lookup table](https://github.com/QCoherence/RFSoC/wiki/General-features#analogue-to-digital-lookup-table)
+
+ * [Sequencer](https://github.com/QCoherence/RFSoC/wiki/General-features#sequencer)
+
 2. [How to use the driver](https://github.com/QCoherence/RFSoC/wiki/how-to_use-the-driver) 
  * Pulses generation
  * Function parameters 
