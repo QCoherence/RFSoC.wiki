@@ -20,8 +20,7 @@ rfsoc.n_points(n_points)
 
 
 
-## Pulses and acquisition generation
-
+## Pulses and acquisition creation
 
 ### Pulses generation
 
@@ -87,6 +86,20 @@ The parameters for the acquisition are:
 - **param**: parameters of the mode used. It should be a list since several LUT can be used. 
 - **LUT**: saving or not the acquisition in the ADC memory. It can be used for memory use optimization. If False, it will inherit from the pointers of the previously stored pulses in the same channel 
 - **parent**: legacy parameters, can be use to define a acquisition start with respect to another one. May not work.  
+
+### Pulses and acquisition concatenation and storage
+
+After defining the pulses you want to generate and the acquisition you want to record you have to concatenate them in a Panda DataFram ([see](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html)). The following example shows how to do so: 
+
+```python 
+import pandas as pd
+ 
+pulses = pd.DataFrame()
+pulses = pd.concat([pulses, pd.DataFrame.from_records([pulse_sin])], ignore_index=True)
+pulses = pd.concat([pulses, pd.DataFrame.from_records([record_sin])], ignore_index=True)
+```
+
+
 
 ## Function parameters 
 
