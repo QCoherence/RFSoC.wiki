@@ -31,7 +31,7 @@ The parameters for the pulses are :
 - param: parameters of the mode used
 - LUT: saving or not the pulses in the DAC memory. It can be used for memory use optimization. 
 - starting_pointer: shift in time (µs) from the starting address of this pulses ([see](https://github.com/QCoherence/RFSoC/wiki/General-features#digital-to-analogue-dac-lookup-table-lut))
-- parent: legacy parameters, can be use to define a pulses start with respect to another one. May not work.  
+- **parent**: legacy parameters, can be use to define a pulses start with respect to another one. May not work.  
 
 
 ### Function parameters 
