@@ -6,6 +6,12 @@ The goal is not to make a complete review of the architecture of this firmware n
 The RFSoc generates signal from 4 DAC for now. In theory there is 8 physical channel but only 4 of them can generate signal for now. 
 To generate signal we store the waveforms to be played in the DAC LUT. Each channel can store 128000 points that are played at 2GS/s. Hence, waveforms up to 64µs can be played. 
 
+The waveforms are stored at a given address of the LUT memory. 
+
+![mem_git_1](https://user-images.githubusercontent.com/116007376/196683797-a24a06da-e2eb-4619-8fbd-22bc0ea91346.svg)
+
+
+
 
 
 ### Analogue to Digital (ADC) mixing scheme
