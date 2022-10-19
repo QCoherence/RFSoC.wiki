@@ -67,9 +67,11 @@ The parameters for the acquisition are:
 - **LUT**: saving or not the acquisition in the ADC memory. It can be used for memory use optimization. If False, it will inherit from the pointers of the previously stored pulses in the same channel 
 - **parent**: legacy parameters, can be use to define a acquisition start with respect to another one. May not work.  
 
-
-
 ### Function parameters 
+
+To define the pulses and acquisition we have to define the parameters of that pulses, labelled `param`
+
+
 ### Acquisition parameters
 ### Output data format
 ### Useful functions
