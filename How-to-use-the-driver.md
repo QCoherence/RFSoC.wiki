@@ -17,7 +17,11 @@ pulse_sin = dict(label='signal',                            # label of the pulse
                           parent=None)                      # legacy/ not used in this version 
 `
 
-
+```ruby
+require 'redcarpet'
+markdown = Redcarpet.new("Hello World!")
+puts markdown.to_html
+```
 
 
 ### Function parameters 
