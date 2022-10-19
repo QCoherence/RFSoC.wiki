@@ -2,7 +2,7 @@ This section explains how to use the driver to generate a given sequence of puls
 
 ## Import the driver and set acquisition parameters
 
-The RFSoC driver can be imported using: 
+The RFSoC driver is imported and a RFSOC station is created using: 
 ```python 
 from RFSoC import RFSoC
 rfsoc = RFSoC('RFSoC', 'TCPIP::{}::{}::SOCKET'.format('YOUR_IP',5001))
@@ -99,6 +99,17 @@ pulses = pd.concat([pulses, pd.DataFrame.from_records([pulse_sin])], ignore_inde
 pulses = pd.concat([pulses, pd.DataFrame.from_records([record_sin])], ignore_index=True)
 ```
 
+Finally the pulses are stored in the RFSoC station using: 
+
+```python 
+rfsoc.pulses = pulses
+```
+
+and the Sequencer, DAC and ADC LUT are filled calling: 
+
+```python
+rfsoc.process_sequencing_IQ_table()
+```
 
 
 ## Function parameters 
