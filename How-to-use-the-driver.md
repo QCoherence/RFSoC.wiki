@@ -38,7 +38,18 @@ The parameters for the pulses are :
 ### Acquisition generation 
 
 ```python 
-
+record_sin = dict(label='record_signal',                    
+                  module='ADC', 
+                  channel=channel_ro, 
+                  demodulation_channels=channel_demod,  
+                  mode='sin',                          
+                  LUT=True, 
+                  param=param_demod,                   
+                  start=time_start_adc, 
+                  length=ro_length, 
+                  dead_time = dead_time,
+                  repetitions=average,
+                  parent=None)
 ```
 
 
