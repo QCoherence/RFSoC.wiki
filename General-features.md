@@ -12,7 +12,7 @@ The waveforms are stored at a given address of the LUT memory. For example, in t
 
 In addition to that, pointers can be set to define from where in the memory the DAC will start to play. Also, memory case can be set to a value that will stop the DAC. Hence, using these two features we store the pulses in the way depicted in the following figure: 
 
-[mem_git_2.pdf](https://github.com/QCoherence/RFSoC/files/9820306/mem_git_2.pdf)
+![mem_git_2](https://user-images.githubusercontent.com/116007376/196687792-635f89c3-d6bf-4c37-9e70-ed9f9c4cbeb4.svg)
 
 Each waveforms is attached to a pointer used to keep track of the starting address. Also, each waveforms is separated by a stop bit (crossed out box). 
 
