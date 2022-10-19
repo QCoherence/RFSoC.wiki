@@ -25,4 +25,9 @@ The RFSoc can acquire signals from 4 different ADC. As for the DAC, the cards is
 For example, ADC 1 can be sent to the ADC LUT mixer 1, 2, 3 or/and 4 simultaneously while ADC 4 can be sent to the ADC LUT mixer 3 or/and 4. This allows multiple demodulation on the same input signal. 
 
 ### Analogue to Digital Lookup table
+
+As with the DAC LUT, each ADC LUT can store up to 128000 points per channel that can be read at 2GS/s.
+
+
+
 ### Sequencer
