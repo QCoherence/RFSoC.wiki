@@ -26,10 +26,10 @@ The parameters for the pulses are :
 - **mode**: 'sin', 'trigger', 'sin+sin' and 'DC' can be used. 'sin' is a sum of a sin and DC component, 'trigger' is sending a trigger only the channel associated with the DAC, 'sin+sin' is a sum of two sin and 'DC' is a DC pulses. 
 - **start**: starting time of the pulse in µs
 - **length**: pulse length in µs
-- **repetitions**: number of times the pulse is played within loop in (see (https://github.com/QCoherence/RFSoC/wiki/General-features#sequencer))
+- **repetitions**: number of times the pulse is played within loop in ([see](https://github.com/QCoherence/RFSoC/wiki/General-features#sequencer))
 - **dead_time**: dead time between the pulses and the end of loop in. Hence if only one pulses is played it is the dead time between two pulses. 
 - **param**: parameters of the mode used
-- **starting_pointer**: shift in time (µs) from the starting address of this pulses ([see](https://github.com/QCoherence/RFSoC/wiki/General-features#digital-to-analogue-dac-lookup-table-lut) )
+- **starting_pointer**: shift in time (µs) from the starting address of this pulses ([see](https://github.com/QCoherence/RFSoC/wiki/General-features#digital-to-analogue-dac-lookup-table-lut))
 - **LUT**: saving or not the pulses in the DAC memory. It can be used for memory use optimization. If False, it will inherit from the pointer of the previously stored pulses in the same channel 
 - **parent**: legacy parameters, can be use to define a pulses start with respect to another one. May not work.  
 
