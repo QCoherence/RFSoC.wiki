@@ -63,7 +63,8 @@ However for now only two loops are allowed in the driver. Moreover, they should 
   
 ![seq_git_2](https://user-images.githubusercontent.com/116007376/196718014-93287083-6cad-47ea-a909-352a43dc2c7b.svg)
 
-
+- a loop in that can start at any instruction but as to be the last set of instructions. 
+- a loop out that encapsulate the all sequence.
 
 
 
