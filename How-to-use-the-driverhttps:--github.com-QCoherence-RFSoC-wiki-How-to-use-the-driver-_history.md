@@ -93,9 +93,7 @@ param_trigger = None
 ```
 where `'amp'` controls the amplitude in Volt, `'freq'` the frequency in Hertz, `'phase_offset'` the phase in radian and `'dc_offset'` set an offset in Volt. 
 
-**Important**: because of internal firmware design the `'amp'` set the peak-to-peak amplitude for the DAC while it set the peak amplitude for the ADC. 
-
-
+**Important**: because of internal firmware design the `'amp'` set the peak-to-peak amplitude for the DAC while it set the peak amplitude for the ADC. Also the DAC can deliver at max a peak-to-peak signal of amplitude 1V.
 
 
 ### Acquisition parameters
