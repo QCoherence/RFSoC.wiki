@@ -39,9 +39,17 @@ Therefore, the LUT will play from the start pointer to the stop pointer and loop
 
 ### Sequencer
 
-The sequencer plays a set of instruction as a function of time. It plays a new instructions any every clock tick, that are happening every 4ns with the current cards. Note that in practice some instructions take more than one clock tick (see [here](http://cowork.neel.cnrs.fr/project-docs/RFSoC_Instrument/sequencer/). 
+The sequencer plays a set of instruction as a function of time. It plays a new instructions any every clock tick, that are happening every 4ns with the current cards. Note that in practice some instructions take more than one clock tick (see [here](http://cowork.neel.cnrs.fr/project-docs/RFSoC_Instrument/sequencer/)). 
 
-Some typical instruction are: 
+Some typical instructions are: 
+- Start or stop ADCx / DACx
+- Set start address ADCx / DACx
+- Set loop and stop address of ADCx
+- Set number of points to acquire ADCx
+- Set routing between ADCx and ADC LUTx
+- Set the start and stop point of a loop
+- ...
+
 
 
 
