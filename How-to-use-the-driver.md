@@ -69,7 +69,7 @@ The parameters for the acquisition are:
 
 ### Function parameters 
 
-To define the pulses and acquisition we have to define the parameters of that pulses, labelled `python param`
+To define the pulses and acquisition we have to define the parameters of that pulses, labelled ```python param```
 
 
 ### Acquisition parameters
