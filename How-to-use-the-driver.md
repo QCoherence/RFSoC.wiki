@@ -19,10 +19,10 @@ pulse_sin = dict(label='signal',
                  starting_pointer=0,         
                  parent=None)             
 ```
-the parameters for the pulses are : 
-- label: label of the pulses, every pulse should have a different label.
-- module: 'DAC' indicate that this dictionary is a pulse.
-- channel: DAC channel
+The parameters for the pulses are : 
+- **label**: label of the pulses, every pulse should have a different label.
+- **module**: 'DAC' indicate that this dictionary is a pulse.
+- **channel**: DAC channel
 - mode: 'sin', 'trigger', 'sin+sin' and 'DC' can be used. 'sin' is a sum of a sin and DC component, 'trigger' is sending a trigger only the channel associated with the DAC, 'sin+sin' is a sum of two sin and 'DC' is a DC pulses. 
 - start: starting time of the pulse in µs
 - length: pulse length in µs
