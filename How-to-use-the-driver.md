@@ -143,3 +143,13 @@ where `'amp'` controls the amplitude in Volt, `'freq'` the frequency in Hertz, `
 
 ## Output data format
 ## Useful functions
+
+Here are some useful functions, parameters: 
+
+```python 
+rfsoc.debug_mode = True
+rfsoc.display_IQ_progress = True
+rfsoc.debug_mode_waveform_string = False
+rfsoc.display_sequence = True  
+```
+
