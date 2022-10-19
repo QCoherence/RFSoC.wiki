@@ -37,5 +37,12 @@ we can define three pointers for the ADC:
 
 Therefore, the LUT will play from the start pointer to the stop pointer and loop from the loop pointer to the stop pointer until it has the set number of points. 
 
-
 ### Sequencer
+
+The sequencer plays a set of instruction as a function of time. It plays a new instructions any every clock tick, that are happening every 4ns with the current cards. Note that in practice some instructions take more than one clock tick (see [here](http://cowork.neel.cnrs.fr/project-docs/RFSoC_Instrument/sequencer/). 
+
+Some typical instruction are: 
+
+
+
+
