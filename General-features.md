@@ -3,7 +3,7 @@ The goal is not to make a complete review of the architecture of this firmware n
 
 ### Digital to Analogue (DAC) Lookup table (LUT)
 
-The RFSoc generates signal from 4 DAC for now. In theory there is 8 physical channel but only 4 of them can generate signal for now. 
+The RFSoc generates signals from 4 DAC for now. In theory there is 8 physical channels but only 4 of them can generate signal for now. 
 To generate signal we store the waveforms to be played in the DAC LUT. Each channel can store 128000 points that are played at 2GS/s. Hence, waveforms up to 64µs can be played. 
 
 The waveforms are stored at a given address of the LUT memory. For example, in the figure below, representing the LUT memory of DAC 1, two waveforms of respectively three and two points are stored at the address 0 and 5. 
@@ -17,5 +17,9 @@ In addition to that, pointers can be set to define from where in the memory the 
 Each waveforms is attached to a pointer used to keep track of the starting address. Also, each waveforms is separated by a stop bit (crossed out box). 
 
 ### Analogue to Digital (ADC) mixing scheme
+
+The RFSoc can acquire signals from 4 different ADC. As for the DAC, the cards is equiped with 8 physical channels but only 4 of them can be used for now. An acquired signals can be mixing to the LUT of the ADC. Before describing the ADC LUT structure we will do an overview of the routing between the ADC input and the mixers. 
+
+
 ### Analogue to Digital Lookup table
 ### Sequencer
