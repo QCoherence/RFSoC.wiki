@@ -145,7 +145,7 @@ where `'amp'` controls the amplitude in Volt, `'freq'` the frequency in Hertz, `
 
 
 ```python 
-result=rfsoc.IQINT_ALL.get()
+result=rfsoc.IQINT_ALL()
 ```
 
 
