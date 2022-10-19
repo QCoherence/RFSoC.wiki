@@ -144,16 +144,16 @@ where `'amp'` controls the amplitude in Volt, `'freq'` the frequency in Hertz, `
 ## Output data format
 ## Useful functions and parameters
 
-Here parameters: 
+Here some parameters: 
 
 ```python 
 rfsoc.debug_mode = True
 rfsoc.display_IQ_progress = True
-rfsoc.debug_mode_waveform_string = False
 rfsoc.display_sequence = True  
 ```
+where `debug_mode` is printing informations that can be useful while creating a new sequence or when working on the driver, `display_IQ_progress` shows how much of the total sequence has been played and `display_sequence` is a graphical interface showing the first iteration of loop out ([see](https://github.com/QCoherence/RFSoC/wiki/General-features#sequencer)).
 
-Here is a useful function: 
+Here is an useful function: 
 
 ``` python 
 rfsoc.time_conversion(10.1)
@@ -171,7 +171,7 @@ time_wait_step = rfsoc.time_conversion(10)
 time_vec = np.arange(time_wait_start, time_wait_stop + time_wait_step, time_wait_step)
 
 ```
- and not 
+ and not:
 
 ```python 
 rfsoc.time_conversion(time_vec)
