@@ -12,7 +12,7 @@
  * Function parameters 
  * Acquisition parameters
  * Output data format
- * Useful function 
+ * Useful functions
 3. [Jupyter notebook example](https://github.com/QCoherence/RFSoC/wiki/Jupyter-notebook-example) 
  * Ramsey 
  * One-tone
