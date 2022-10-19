@@ -56,6 +56,12 @@ Some typical instructions are:
 
 As shown in the following figure : 
 
+![seq_git](https://user-images.githubusercontent.com/116007376/196715961-7d2b3ca8-ca28-43ff-82dd-0ace740428d9.svg)
+
+a set of instructions can be looped in the sequencer. Here the instruction 1 to 6 are looped a given number of time. As of now the firmware allows to concatenate and/or define up to 15 loops.
+However for now only two loops are allowed in the driver. Moreover, they should respect the following structure: 
+  
+![seq_git_2](https://user-images.githubusercontent.com/116007376/196718014-93287083-6cad-47ea-a909-352a43dc2c7b.svg)
 
 
 
