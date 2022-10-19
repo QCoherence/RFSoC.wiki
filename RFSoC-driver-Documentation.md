@@ -1,4 +1,7 @@
 Content 
+
+***
+
 1. General features
  * Digital to Analogue (DAC) Lookup table (LUT)
  * Analogue to Digital (ADC) mixing scheme
@@ -14,5 +17,11 @@ Content
  * Ramsey 
  * One-tone
  * On-Off pulses 
+
+
+***
+
  
 
+1. General feature 
+ * Digital to Analogue (DAC) Lookup table (LUT)
