@@ -141,7 +141,18 @@ where `'amp'` controls the amplitude in Volt, `'freq'` the frequency in Hertz, `
 **Important**: because of internal firmware design the `'amp'` set the peak-to-peak amplitude for the DAC while it set the peak amplitude for the ADC. Also the DAC can deliver at max a peak-to-peak signal of amplitude 1V.
 
 
-## Output data format
+## Start the sequence and get output data
+
+```python 
+```
+
+
+
+
+
+
+
+
 ## Useful functions and parameters
 
 Here some parameters: 
