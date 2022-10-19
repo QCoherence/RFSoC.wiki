@@ -1,6 +1,6 @@
 This section explains how to use the driver to generate a given sequence of pulses and acquisitions. 
 
-### Pulses generation
+## Pulses generation
 
 The first step is to fill dictionaries that will contain the pulse (DAC) or acquisition (ADC) parameters. Below a typical pulses dictionary is shown:
 
@@ -32,6 +32,9 @@ The parameters for the pulses are :
 - **starting_pointer**: shift in time (µs) from the starting address of this pulses ([see](https://github.com/QCoherence/RFSoC/wiki/General-features#digital-to-analogue-dac-lookup-table-lut))
 - **LUT**: saving or not the pulses in the DAC memory. It can be used for memory use optimization. If False, it will inherit from the pointer of the previously stored pulses in the same channel 
 - **parent**: legacy parameters, can be use to define a pulses start with respect to another one. May not work.  
+
+
+
 
 
 ### Function parameters 
