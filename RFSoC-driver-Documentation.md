@@ -14,11 +14,5 @@ Content
  * Ramsey 
  * One-tone
  * On-Off pulses 
-
-
-* Unordered list can use asterisks
-- Or minuses
-+ Or pluses
-
  
 
