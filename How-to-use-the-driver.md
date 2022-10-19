@@ -1,6 +1,29 @@
 This section explains how to use the driver to generate a given sequence of pulses and acquisitions. 
 
+## Import the driver and set acquisition parameters
+
+After importing the RFSoC driver you can create a station in QCodes using the following commandes: 
+
+
+The RFSoC driver can be imported using: 
+```python 
+from RFSoC import RFSoC
+rfsoc = RFSoC('RFSoC', 'TCPIP::{}::{}::SOCKET'.format('YOUR_IP',5001))
+```
+
+where `'YOUR_IP'` is actually your IP.  
+
+
+
+```python
+rfsoc.acquisition_mode('INT')
+rfsoc.n_points(n_points)
+
+```
+
+
 ## Pulses and acquisition generation
+
 
 ### Pulses generation
 
@@ -67,7 +90,7 @@ The parameters for the acquisition are:
 - **LUT**: saving or not the acquisition in the ADC memory. It can be used for memory use optimization. If False, it will inherit from the pointers of the previously stored pulses in the same channel 
 - **parent**: legacy parameters, can be use to define a acquisition start with respect to another one. May not work.  
 
-### Function parameters 
+## Function parameters 
 
 To define the pulses and acquisition we have to define the parameters of that pulses, labelled ```param```. For each of them but the 'trigger' (which take None as an argument) they are dictonary. Hereafter are some examples displaying the parameters of the different mode: 
 
@@ -95,20 +118,6 @@ where `'amp'` controls the amplitude in Volt, `'freq'` the frequency in Hertz, `
 
 **Important**: because of internal firmware design the `'amp'` set the peak-to-peak amplitude for the DAC while it set the peak amplitude for the ADC. Also the DAC can deliver at max a peak-to-peak signal of amplitude 1V.
 
-### Acquisition parameters
 
-After importing the RFSoC driver you can create a station in QCodes using the following commandes: 
-
-```python 
-from RFSoC import RFSoC
-rfsoc = RFSoC('RFSoC', 'TCPIP::{}::{}::SOCKET'.format('YOUR_IP',5001))
-```
-```python
-rfsoc.acquisition_mode('INT')
-rfsoc.n_points(n_points)
-
-```
-
-
-### Output data format
-### Useful functions
+## Output data format
+## Useful functions
