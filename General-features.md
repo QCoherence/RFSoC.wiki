@@ -10,6 +10,9 @@ The waveforms are stored at a given address of the LUT memory. For example, in t
 
 ![mem_git_1](https://user-images.githubusercontent.com/116007376/196684051-d0b86840-ae4d-4496-a230-60df083d3304.svg)
 
+In addition to that, pointers can be set to define from where in the memory the DAC will start to play. Also, memory case can be set to a value that will stop the DAC. Hence, using these two features we store the pulses in the way depicted in the following figure: 
+
+![mem_git_2](https://user-images.githubusercontent.com/116007376/196686300-3f355557-39af-4d87-af17-91d30d8206ee.svg)
 
 
 
