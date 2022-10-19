@@ -54,6 +54,9 @@ Some typical instructions are:
 - Set the start and stop point of a loop
 - ...
 
+As shown in the following figure : 
+
+
 
 
 
