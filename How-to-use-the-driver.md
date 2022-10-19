@@ -2,7 +2,7 @@ This section explains how to use the driver to generate a given sequence of puls
 
 ### Pulses generation
 
-`
+``` python 
 pulse_sin = dict(label='signal',                            # label of the pulse 
                           module='DAC',                     # 'DAC' or 'ADC'
                           channel=channel_ro,               # DAC channel
@@ -15,7 +15,7 @@ pulse_sin = dict(label='signal',                            # label of the pulse
                           LUT=True,                         # saving or not the pulses in the DAC memory
                           starting_pointer=0,               # where to set the starting pointer from the starting time
                           parent=None)                      # legacy/ not used in this version 
-`
+```
 
 ```ruby
 require 'redcarpet'
