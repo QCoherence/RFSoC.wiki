@@ -159,6 +159,23 @@ Here is a useful function:
 rfsoc.time_conversion(10.1)
 
 ```
+It ensure that any time used during a pulse sequence is compatible with the clock tick of the sequencer. Careful, when using time vector all the element defining this vector should be pass through this function. An exemple is: 
 
+```python
+
+import numpy as np
+
+time_wait_start =rfsoc.time_conversion(2)
+time_wait_stop = rfsoc.time_conversion(20)
+time_wait_step = rfsoc.time_conversion(10)
+time_vec = np.arange(time_wait_start, time_wait_stop + time_wait_step, time_wait_step)
+
+```
+ and not 
+
+```python 
+rfsoc.time_conversion(time_vec)
+
+```
 
 
