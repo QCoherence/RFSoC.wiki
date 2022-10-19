@@ -2,8 +2,11 @@ This section explains how to use the driver to generate a given sequence of puls
 
 ### Pulses generation
 
+The first step is to fill dictionaries that will contain the pulse or aquisition parameters: 
+
+
 ``` python 
-pulse_sin = dict(label='signal',                            # label of the pulse 
+pulse_sin = dict(label='signal',                   # label of the pulse 
                  module='DAC',                     # 'DAC' or 'ADC'
                  channel=channel_ro,               # DAC channel
                  mode='sin',                       # if DAC 'sin', 'trigger', 'sin+sin' can be used
