@@ -95,7 +95,20 @@ where `'amp'` controls the amplitude in Volt, `'freq'` the frequency in Hertz, `
 
 **Important**: because of internal firmware design the `'amp'` set the peak-to-peak amplitude for the DAC while it set the peak amplitude for the ADC. Also the DAC can deliver at max a peak-to-peak signal of amplitude 1V.
 
-
 ### Acquisition parameters
+
+After importing the RFSoC driver you can create a station in QCodes using the following commandes: 
+
+```python 
+from RFSoC import RFSoC
+rfsoc = RFSoC('RFSoC', 'TCPIP::{}::{}::SOCKET'.format('YOUR_IP',5001))
+```
+```python
+rfsoc.acquisition_mode('INT')
+rfsoc.n_points(n_points)
+
+```
+
+
 ### Output data format
 ### Useful functions
