@@ -142,9 +142,9 @@ where `'amp'` controls the amplitude in Volt, `'freq'` the frequency in Hertz, `
 
 
 ## Output data format
-## Useful functions
+## Useful functions and parameters
 
-Here are some useful functions, parameters: 
+Here parameters: 
 
 ```python 
 rfsoc.debug_mode = True
@@ -152,4 +152,13 @@ rfsoc.display_IQ_progress = True
 rfsoc.debug_mode_waveform_string = False
 rfsoc.display_sequence = True  
 ```
+
+Here is a useful function: 
+
+``` python 
+rfsoc.time_conversion(10.1)
+
+```
+
+
 
