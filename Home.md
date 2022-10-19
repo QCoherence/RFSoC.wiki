@@ -2,7 +2,7 @@
 
 ***
 
-1. ### [General features](https://github.com/QCoherence/RFSoC/wiki/General-features)
+1. [General features](https://github.com/QCoherence/RFSoC/wiki/General-features)
 
  * [Digital to Analogue (DAC) Lookup table (LUT)](https://github.com/QCoherence/RFSoC/wiki/General-features#digital-to-analogue-dac-lookup-table-lut)
 
