@@ -14,7 +14,9 @@ In addition to that, pointers can be set to define from where in the memory the 
 
 ![mem_git_2](https://user-images.githubusercontent.com/116007376/196687792-635f89c3-d6bf-4c37-9e70-ed9f9c4cbeb4.svg)
 
-Each waveforms is attached to a pointer used to keep track of the starting address. Also, each waveforms is separated by a stop bit (crossed out box). 
+Each waveforms is attached to a pointer used to keep track of the starting address. Also, each waveforms is separated by a stop bit (crossed out box). The pointer can be shifted from the start of the stored waveform simply by pointing towards a different address. For example it could be address 1 of the depicted LUT for the first pulses.
+
+Note that DAC pointers can be set every multiple of 11 waveform points.  
 
 ### Analogue to Digital (ADC) mixing scheme
 
@@ -35,7 +37,9 @@ we can define three pointers for the ADC:
 - a loop pointer, it will be the new start address after the first stop.
 - a stop pointer, it is where the LUT stop playing and restart from the loop pointer if needed. 
 
-Therefore, the LUT will play from the start pointer to the stop pointer and loop from the loop pointer to the stop pointer until it has the set number of points. 
+Therefore, the LUT will play from the start pointer to the stop pointer and loop from the loop pointer to the stop pointer until it has the set number of points. For now, the driver only allow the loop pointer to be the same as the start pointer. Moreover the start pointer is fixed at the beginning of the stored pulse.   
+
+Note that ADC pointers can be set every multiple of 8 waveform points.
 
 ### Sequencer
 
