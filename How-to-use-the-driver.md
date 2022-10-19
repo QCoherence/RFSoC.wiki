@@ -143,12 +143,17 @@ where `'amp'` controls the amplitude in Volt, `'freq'` the frequency in Hertz, `
 
 ## Start the sequence and get output data
 
+
 ```python 
+result=rfsoc.IQINT_ALL.get()
 ```
 
 
+```python 
+I_no_avg = res[1][chd-1].reshape(n_points, average)
+Q_no_avg = res[0][chd-1].reshape(n_points, average)
 
-
+```
 
 
 
