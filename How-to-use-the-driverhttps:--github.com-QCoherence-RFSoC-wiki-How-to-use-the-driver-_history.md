@@ -88,6 +88,8 @@ param_sin_sin = {'amp1':amp,
                  'phase_offset2':phase_offset2,
                  'dc_offset':dc_offset}
 
+param_trigger = None
+
 ```
 
 
