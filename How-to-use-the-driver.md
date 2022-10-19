@@ -64,7 +64,7 @@ The parameters for the acquisition are:
 - **repetitions**: number of times the signal is recorded within loop in ([see](https://github.com/QCoherence/RFSoC/wiki/General-features#sequencer))
 - **dead_time**: dead time between the acquisition and the end of loop in. Hence if only one acquisition is played it is the dead time between two acquisition. 
 - **param**: parameters of the mode used. It should be a list since several LUT can be used. 
-- **LUT**: saving or not the acquisition in the ADC memory. It can be used for memory use optimization. If False, it will inherit from the pointer of the previously stored pulses in the same channel 
+- **LUT**: saving or not the acquisition in the ADC memory. It can be used for memory use optimization. If False, it will inherit from the pointers of the previously stored pulses in the same channel 
 - **parent**: legacy parameters, can be use to define a acquisition start with respect to another one. May not work.  
 
 
