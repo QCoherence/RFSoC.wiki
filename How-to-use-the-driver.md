@@ -2,7 +2,7 @@ This section explains how to use the driver to generate a given sequence of puls
 
 ### Pulses generation
 
-The first step is to fill dictionaries that will contain the pulse or aquisition parameters: 
+The first step is to fill dictionaries that will contain the pulse (DAC) or acquisition (ADC) parameters. Below a typical pulses dictionary is shown:
 
 
 ``` python 
@@ -19,6 +19,20 @@ pulse_sin = dict(label='signal',                   # label of the pulse
                  starting_pointer=0,               # where to set the starting pointer from the starting time
                  parent=None)                      # legacy/ not used in this version 
 ```
+the parameters for the pulses are : 
+- label 
+- module 
+- channel
+- mode
+- start 
+- length 
+- repetitions
+- dead_time
+- param
+- LUT
+- starting_pointer
+- parent 
+
 
 
 
