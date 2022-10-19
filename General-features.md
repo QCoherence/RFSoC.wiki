@@ -8,7 +8,8 @@ To generate signal we store the waveforms to be played in the DAC LUT. Each chan
 
 The waveforms are stored at a given address of the LUT memory. 
 
-![mem_git_1](https://user-images.githubusercontent.com/116007376/196683797-a24a06da-e2eb-4619-8fbd-22bc0ea91346.svg)
+![mem_git_1](https://user-images.githubusercontent.com/116007376/196684051-d0b86840-ae4d-4496-a230-60df083d3304.svg)
+
 
 
 
