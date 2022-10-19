@@ -18,12 +18,11 @@ Each waveforms is attached to a pointer used to keep track of the starting addre
 
 ### Analogue to Digital (ADC) mixing scheme
 
-The RFSoc can acquire signals from 4 different ADC. As for the DAC, the cards is equiped with 8 physical channels but only 4 of them can be used for now. An acquired signals can be mixing to the LUT of the ADC. Before describing the ADC LUT structure we will do an overview of the routing between the ADC input and the mixers. 
+The RFSoc can acquire signals from 4 different ADC. As for the DAC, the cards is equiped with 8 physical channels but only 4 of them can be used for now. An acquired signals can be mixing to the LUT of the ADC. Before describing the ADC LUT structure we will do an overview of the routing between the ADC input and the mixers. In the following figure we see the different routing that are possible for the ADC. 
 
 ![adc_wiring_git](https://user-images.githubusercontent.com/116007376/196693967-a16033dd-db20-4092-b2f1-0e17bf95c1a8.svg)
 
-
-
+For example, ADC 1 can be sent to the ADC LUT mixer 1, 2, 3 or/and 4 simultaneously while ADC 4 can be sent to the ADC LUT mixer 3 or/and 4. This allows multiple demodulation on the same input signal. 
 
 ### Analogue to Digital Lookup table
 ### Sequencer
