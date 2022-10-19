@@ -35,6 +35,7 @@ we can define three pointers for the ADC:
 - a loop pointer, it will be the new start address after the first stop.
 - a stop pointer, it is where the LUT stop playing and restart from the loop pointer if needed. 
 
+Therefore, the LUT will play from the start pointer to the stop pointer and loop from the loop pointer to the stop pointer until it has the set number of points. 
 
 
 ### Sequencer
