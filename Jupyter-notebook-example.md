@@ -21,7 +21,7 @@ the darkest colour indicates the sequence stored in loop in. This notebook is a 
 Also the notebook shows how to treat the data for such concatenated loops.
 
 ### On-Off pulses 
-This sequence is a good example using the loop in and out while using two pulses in the loop in. It first send a trigger to another apparatus (for example a microwave sources) and play two pulses, one of the wanted amplitude and a second one of amplitude 0: 
+This sequence is a good example using the loop in and out while using two pulses in the loop in. It first sends a trigger to another apparatus (for example a microwave sources) and play two pulses, one of the wanted amplitude and a second one of amplitude 0: 
 
 ![onoff](https://user-images.githubusercontent.com/116007376/196962176-9c0c5454-116b-4e48-8182-9c90201449e9.png)
 
@@ -29,4 +29,6 @@ It can be used to subtract a setup background. Because there is more than one pu
 
 This notebook can also be used to understand how to play with the data format when you have interleaved pulses. 
 
+
+### Rabi 
 
