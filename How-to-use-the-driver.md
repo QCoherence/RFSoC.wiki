@@ -147,19 +147,45 @@ Once set up the sequence is started by calling:
 ```python 
 result=rfsoc.IQINT_ALL()
 ```
-is the acquisition mode is IQ:
+if the acquisition mode is INT:
 
 ```python
 result=rfsoc.RAW_ALL()
 ```
-if the acquisition mode is RAW. 
-
-
-
+if the acquisition mode is RAW. Then, the output data are stored in `result`. For the INT mode, it is a 2D list containing arrays corresponding to the list of acquisitions asked. Hence using:
 
 ```python 
-I_no_avg = res[1][chd-1].reshape(n_points, average)
-Q_no_avg = res[0][chd-1].reshape(n_points, average)
+I_all, Q_all = results
+```
+you create two 1D lists of 1D arrays, each index corresponding to an ADC channel. 
+
+
+
+
+The following script can be used to sort the data in this mode: 
+
+```python 
+
+channel_demod = [1,4] # demodulation channels used in this example 
+
+
+I_tab  = np.empty((rfsoc.n_points(), repetitions, 4))
+Q_tab =  np.empty((rfsoc.n_points(), repetitions, 4))
+
+
+for chd in channel_demod : 
+
+    # I_vec containing all the I values sorted by chronological order
+    I_vec = res[1][chd-1].reshape(n_points, average)
+    # same 
+    Q_vec = res[0][chd-1].reshape(n_points, average)
+    
+    I_tab[:,:,chd-1] = I_no_avg
+    Q_tab[:,:,chd-1] = Q_no_avg
+    
+    I_avg = np.average(I_tab, axis=1)
+    Q_avg = np.average(Q_tab, axis=1)
+
 
 ```
 
