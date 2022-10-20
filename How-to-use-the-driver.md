@@ -147,12 +147,7 @@ Once set up the sequence is started by calling:
 ```python 
 result=rfsoc.IQINT_ALL()
 ```
-if the acquisition mode is INT:
-
-```python
-result=rfsoc.RAW_ALL()
-```
-if the acquisition mode is RAW. Then, the output data are stored in `result`. For the INT mode, it is a 2D list containing 1D arrays corresponding to the list of acquisitions asked. Hence using:
+if the acquisition mode is INT. Then, the output data are stored in `result`. For the INT mode, it is a 2D list containing 1D arrays corresponding to the list of acquisitions asked. Hence using:
 
 ```python 
 I_all, Q_all = results
@@ -187,6 +182,33 @@ Q_avg = np.average(Q_tab, axis=1)
 ```
 
 where `I_avg` and `Q_avg` are two 2D arrays containing the averaged I and Q values as a function of the external parameter controlled by `n_points()` along the first axis and the ADC LUT channels along the second axis. 
+
+The data structure for the RAW mode is slightly different. The pulses sequence is started by calling: 
+
+ ```python
+result=rfsoc.RAW_ALL()
+```
+
+where `result` is a 1D list containing 2D arrays. Each index correspond to the output of a given ADC LUT. The first axis of the 2D arrays is the pulses number, sorted by chronological order. The second axis is, for a given pulses, its sampled points. Hence, you can use the following script to acces the different pulses: 
+
+```python 
+
+ch_demod = [2, 3, 4] #ADC LUT used for this example
+
+for chd in ch_demod: 
+    pulses_per_channel = result[chd-1] # all the pulses in a given channel
+
+    for k in range(len(pulses_per_channel[:,0])):
+
+        pulse = pulses_per_channel[k,:] #take all pulses recorded in the channel one by one 
+
+
+
+
+
+
+
+```
 
 
 
