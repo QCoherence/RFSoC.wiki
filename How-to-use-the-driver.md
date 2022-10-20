@@ -186,7 +186,7 @@ Q_avg = np.average(Q_tab, axis=1)
 
 ```
 
-where `I_avg` and `Q_avg` are two 2D arrays containing the averaged I and Q values as a function of the external parameter controlled by `n_points()` on the first axis and the 
+where `I_avg` and `Q_avg` are two 2D arrays containing the averaged I and Q values as a function of the external parameter controlled by `n_points()` along the first axis and the ADC LUT channels along the second axis. 
 
 
 
