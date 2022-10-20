@@ -164,7 +164,7 @@ To go further we can give a example where `repetitions` is used to average an ac
 
 ```python 
 
-channel_demod = [1,4] # demodulation channels used in this example 
+channel_demod = [1,4] # demodulation channels used in this example:
 
 
 I_tab  = np.empty((rfsoc.n_points(), repetitions, 4))
@@ -184,8 +184,10 @@ for chd in channel_demod :
 I_avg = np.average(I_tab, axis=1)
 Q_avg = np.average(Q_tab, axis=1)
 
-
 ```
+
+where `I_avg` and `Q_avg` are two 2D arrays containing the averaged I and Q values as a function of the external parameter controlled by `n_points()` on the first axis and the 
+
 
 
 
