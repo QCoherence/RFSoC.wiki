@@ -158,7 +158,6 @@ you create two 1D lists of 1D arrays, each index corresponding to an ADC channel
 To go further we can give a example where `repetitions` is used to average an acquisition and `n_points()` will be used to sweep an external parameters (for example a microwave source frequency). If all the acquisitions are contained in loop in (and hence no acquisition are only in loop out) like for OneTone or TwoTones the following script can be used: 
 
 ```python 
-
 channel_demod = [1,4] # demodulation channels used in this example:
 
 
@@ -192,22 +191,13 @@ result=rfsoc.RAW_ALL()
 where `result` is a 1D list containing 2D arrays. Each index correspond to the output of a given ADC LUT. The first axis of the 2D arrays is the pulses number, sorted by chronological order. The second axis is, for a given pulses, its sampled points. Hence, you can use the following script to acces the different pulses: 
 
 ```python 
-
 ch_demod = [2, 3, 4] #ADC LUT used for this example
 
 for chd in ch_demod: 
     pulses_per_channel = result[chd-1] # all the pulses in a given channel
 
     for k in range(len(pulses_per_channel[:,0])):
-
         pulse = pulses_per_channel[k,:] #take all pulses recorded in the channel one by one 
-
-
-
-
-
-
-
 ```
 
 
