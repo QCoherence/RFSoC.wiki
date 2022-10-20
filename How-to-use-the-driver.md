@@ -143,10 +143,18 @@ where `'amp'` controls the amplitude in Volt, `'freq'` the frequency in Hertz, `
 
 ## Start the sequence and get output data
 
-
+Once set up the sequence is started by calling:
 ```python 
 result=rfsoc.IQINT_ALL()
 ```
+is the acquisition mode is IQ:
+
+```python
+result=rfsoc.RAW_ALL()
+```
+if the acquisition mode is RAW. 
+
+
 
 
 ```python 
