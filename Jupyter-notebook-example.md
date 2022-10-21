@@ -32,6 +32,9 @@ This notebook can also be used to understand how to play with the data format wh
 
 ### Rabi 
 
+This notebook generates a rabi sequence: 
 
 ![rabi](https://user-images.githubusercontent.com/116007376/197238181-660733a3-956b-4e81-8f4c-fa4f0308771c.png)
+
+To do so you have to use the `starting_pointer` parameters. Hence, this is a good way to understand how it works. Notice that because of the firmware design the RFSoC frequency must have a period that is a multiple of 4ns. Otherwise, the different excitations pulses won't be in phase. To ensure that I added a function that check that you use a correct frequency. However some of these frequencies are rational numbers and not decimal. Hence phase errors can occurs. I strongly suggest to only use the a frequency of 31.25, 50, 62.5 or 125MHz. 
 
