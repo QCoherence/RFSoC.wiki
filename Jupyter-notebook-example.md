@@ -32,5 +32,6 @@ This notebook can also be used to understand how to play with the data format wh
 
 ### Rabi 
 
-![Onetone](https://user-images.githubusercontent.com/116007376/197238105-5910755a-6ae2-4c9d-9ae6-62c3a2b41358.png)
+
+![rabi](https://user-images.githubusercontent.com/116007376/197238181-660733a3-956b-4e81-8f4c-fa4f0308771c.png)
 
