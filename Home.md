@@ -1,34 +1,25 @@
-### Content 
+# V1 Release Notes
 
-***
+## What's New
 
-1. [General features](https://github.com/QCoherence/RFSoC/wiki/General-features)
+* RAW acquisition mode is back
+* Handling of multiple ADC channels 
+* Relative pulse positioning with parent and partner tags is back
+* Updated loop handling
+* Updated pulse visualization
+* Header based ADC data shaping and binning 
+* Extensive debugging mode
+* Upgraded time resolving for pulsing commands
+* Automated PLL reset handling
+* Separated pulse generation for ADC and DAC LUTs to allow user calibration 
+* Automated FPGA clocking checks
+* Explicit sequence logging
+* Debug functions
 
- * [Digital to Analogue (DAC) Lookup table (LUT)](https://github.com/QCoherence/RFSoC/wiki/General-features#digital-to-analogue-dac-lookup-table-lut)
+## Bug Fixes
 
- * [Analogue to Digital (ADC) mixing scheme](https://github.com/QCoherence/RFSoC/wiki/General-features#analogue-to-digital-adc-mixing-scheme)
+* ADC LUT wave generation and filling
+* Data corruption handling
+* Other minor fixes
 
- * [Analogue to Digital Lookup table](https://github.com/QCoherence/RFSoC/wiki/General-features#analogue-to-digital-lookup-table)
-
- * [Sequencer](https://github.com/QCoherence/RFSoC/wiki/General-features#sequencer)
-
-2. [How to use the driver](https://github.com/QCoherence/RFSoC/wiki/how-to_use-the-driver) 
-
- * [Pulses generation](https://github.com/QCoherence/RFSoC/wiki/How-to-use-the-driver#pulses-generation)
-
- * [Function parameters](https://github.com/QCoherence/RFSoC/wiki/How-to-use-the-driver#function-parameters)
-
- * [Acquisition parameters](https://github.com/QCoherence/RFSoC/wiki/How-to-use-the-driver#acquisition-parameters)
-
- * [Output data format](https://github.com/QCoherence/RFSoC/wiki/How-to-use-the-driver#output-data-format)
-
- * [Useful functions](https://github.com/QCoherence/RFSoC/wiki/How-to-use-the-driver#useful-functions)
-
-3. [Jupyter notebook example](https://github.com/QCoherence/RFSoC/wiki/Jupyter-notebook-example) 
-
- * [Ramsey](https://github.com/QCoherence/RFSoC/wiki/Jupyter-notebook-example#ramsey)
-
- * [One-tone](https://github.com/QCoherence/RFSoC/wiki/Jupyter-notebook-example#one-tone)
-
- * [On-Off pulses](https://github.com/QCoherence/RFSoC/wiki/Jupyter-notebook-example#on-off-pulses)
-
+**Full Changelog**: https://github.com/QCoherence/RFSoC/compare/v0.1.0...v1.0.0-beta
