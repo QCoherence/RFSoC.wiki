@@ -1,6 +1,6 @@
 # v1.x.x
 
-### Coming soon
+### Coming soon : check out examples notebook
 
 # v0.x.x
 
